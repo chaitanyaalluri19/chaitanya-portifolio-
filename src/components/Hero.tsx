@@ -65,7 +65,7 @@ const Hero = () => {
                 asChild
               >
                 <a
-                  href="https://drive.google.com/uc?export=download&id=1gAJQEXoeqHLLNK9oXVOu08sOio5yezLL"
+                  href="https://drive.google.com/file/d/1uzMPEFhTK4pD0ZpNhj_OBLmT-KTONTxK/view?usp=sharing"
                   download
                 >
                   <Download className="w-4 h-4 mr-2" />

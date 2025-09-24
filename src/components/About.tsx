@@ -21,8 +21,8 @@ const About = () => {
   const experience = [
     {
       role: "Full-Stack Developer",
-      company: "JPMorgan Chase",
-      period: "2024-present",
+      company: "PTC",
+      period: "2024-present(CONTRACT)",
       achievements: [
         "Built loan origination platform processing $500M+ annually",
         "Improved query performance by 40% using Redis caching",
